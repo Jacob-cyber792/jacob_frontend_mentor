@@ -1,0 +1,43 @@
+body{
+    background-color: hsl(30, 54%, 90%);
+}
+
+.recipe{
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+}
+
+.recipe ul, p, ol, table{
+    line-height: 35px;
+}
+
+.main_recipe{
+    width: 80%;
+    margin: auto;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.main_recipe img{
+    border-radius: 20px;
+    width: 100%;
+}
+
+.p_time{
+    background-color: hsl(30, 54%, 90%);
+    padding: 5px 1px 20px 25px;
+    border-radius: 20px;
+}
+
+.p_time:hover{
+    scale: 1.01;
+    box-shadow: 0px 0px 30px black;
+}
+
+
+
+
